@@ -5,6 +5,7 @@ members = ["crates/mc-wire", "crates/mc-packet", "crates/mc-radio", "crates/mc-t
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 
 [workspace.dependencies]
 anyhow = "1"
