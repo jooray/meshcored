@@ -1,0 +1,9 @@
+[package]
+name = "mc-packet"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aes = "0.8"
+hmac.workspace = true
+sha2.workspace = true

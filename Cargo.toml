@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = ["crates/mc-wire", "crates/mc-packet", "crates/mc-radio", "crates/mc-testkit", "crates/localapi", "crates/meshcored"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+anyhow = "1"
+async-trait = "0.1"
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+clap = { version = "4", features = ["derive"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+hex = "0.4"
+hmac = "0.12"
+p256 = { version = "0.13", features = ["ecdsa", "arithmetic"] }
+rand = "0.8"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+thiserror = "1"
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = "0.24"
+tokio-serial = "5.4"
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+mc-radio = { path = "crates/mc-radio" }
+mc-wire = { path = "crates/mc-wire" }
+mc-packet = { path = "crates/mc-packet" }
+mc-testkit = { path = "crates/mc-testkit" }
+localapi = { path = "crates/localapi" }
